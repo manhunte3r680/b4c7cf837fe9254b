@@ -1,0 +1,365 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 702
+PlayResY: 576
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,38,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:27.21,0:01:29.01,Default,,0,0,0,,In our last episode:
+Dialogue: 0,0:01:29.09,0:01:33.05,Default,,0,0,0,,Disaster struck the Red Fountain\NSchool for Specialists.
+Dialogue: 0,0:01:33.13,0:01:37.17,Default,,0,0,0,,The Trix attacked\Nand Sky was hurt.
+Dialogue: 0,0:01:37.25,0:01:40.69,Default,,0,0,0,,Tecna was shocked when Timmy\Nlet them take the Codex
+Dialogue: 0,0:01:40.77,0:01:45.61,Default,,0,0,0,,and Bloom awakened a new power\Nwithin herself to heal Sky.
+Dialogue: 0,0:02:00.49,0:02:04.25,Default,,0,0,0,,This exercise consists of opening\Nthis padlock using only magic.
+Dialogue: 0,0:02:04.33,0:02:07.81,Default,,0,0,0,,The key to an effective technical\Ncharm is proper pronunciation.
+Dialogue: 0,0:02:07.89,0:02:12.49,Default,,0,0,0,,For instance, this incantation\Nis pronounced 'Expedio Catenam'.
+Dialogue: 0,0:02:12.57,0:02:14.57,Default,,0,0,0,,Please, remember it.
+Dialogue: 0,0:02:14.65,0:02:17.09,Default,,0,0,0,,Bloom, you want to give it a try?
+Dialogue: 0,0:02:17.17,0:02:18.57,Default,,0,0,0,,Sure.
+Dialogue: 0,0:02:19.85,0:02:22.17,Default,,0,0,0,,- Expedio catenam.\N- Well done!
+Dialogue: 0,0:02:22.25,0:02:24.41,Default,,0,0,0,,Now, see what happens\Nif I switch one letter.
+Dialogue: 0,0:02:24.49,0:02:26.65,Default,,0,0,0,,Expedio Catenas.
+Dialogue: 0,0:02:26.73,0:02:28.13,Default,,0,0,0,,See what I mean?
+Dialogue: 0,0:02:28.21,0:02:31.89,Default,,0,0,0,,GIGGLING IN BACKGROUND
+Dialogue: 0,0:02:33.17,0:02:37.13,Default,,0,0,0,,Now, in Elvish, this spell\Nis represented by this symbol.
+Dialogue: 0,0:02:39.65,0:02:42.77,Default,,0,0,0,,Huh. Ah!
+Dialogue: 0,0:02:42.85,0:02:44.77,Default,,0,0,0,,Aah!
+Dialogue: 0,0:02:47.53,0:02:48.93,Default,,0,0,0,,My hero!
+Dialogue: 0,0:02:49.01,0:02:51.57,Default,,0,0,0,,- Flora.\N- Ah hah.
+Dialogue: 0,0:02:54.13,0:02:57.77,Default,,0,0,0,,Ahem! Flora,\Nare you paying attention?
+Dialogue: 0,0:02:57.85,0:02:59.77,Default,,0,0,0,,Huh?
+Dialogue: 0,0:02:59.85,0:03:01.57,Default,,0,0,0,,Uh, yes, Professor.
+Dialogue: 0,0:03:01.65,0:03:04.61,Default,,0,0,0,,Alright. Please, recite the spell.
+Dialogue: 0,0:03:04.69,0:03:07.53,Default,,0,0,0,,Um, let's see...\NExaggero catenas.
+Dialogue: 0,0:03:07.61,0:03:10.17,Default,,0,0,0,,Ah oof!
+Dialogue: 0,0:03:12.01,0:03:13.61,Default,,0,0,0,,Oopsy.
+Dialogue: 0,0:03:13.69,0:03:16.57,Default,,0,0,0,,EVERYONE LAUGHS
+Dialogue: 0,0:03:26.09,0:03:29.17,Default,,0,0,0,,Conorunam expeditum varum.
+Dialogue: 0,0:03:32.01,0:03:33.73,Default,,0,0,0,,Golem!
+Dialogue: 0,0:03:37.65,0:03:39.57,Default,,0,0,0,,Suntanning is bad for your skin.
+Dialogue: 0,0:03:39.65,0:03:41.93,Default,,0,0,0,,Oh, but who cares, Musa.\NA tan looks very nice.
+Dialogue: 0,0:03:42.01,0:03:43.89,Default,,0,0,0,,Well, I'm working\Non my healing powers.
+Dialogue: 0,0:03:43.97,0:03:46.05,Default,,0,0,0,,- I'm gonna do my homework.\N- Huh? But...
+Dialogue: 0,0:03:46.13,0:03:47.57,Default,,0,0,0,,Mm. Me too, good idea.
+Dialogue: 0,0:03:47.65,0:03:49.65,Default,,0,0,0,,Oh! You guys are boring!
+Dialogue: 0,0:03:54.13,0:03:56.41,Default,,0,0,0,,Uh, Layla.\NCan I talk to you for a second?
+Dialogue: 0,0:03:56.49,0:03:57.93,Default,,0,0,0,,Okay, sure.
+Dialogue: 0,0:03:58.01,0:03:59.85,Default,,0,0,0,,So, let me guess.\NThis is about Helia.
+Dialogue: 0,0:03:59.93,0:04:02.53,Default,,0,0,0,,Uh, yes. How did you know\Nit was about him?
+Dialogue: 0,0:04:02.61,0:04:04.73,Default,,0,0,0,,I was just gonna ask\Nif you could help me.
+Dialogue: 0,0:04:04.81,0:04:08.41,Default,,0,0,0,,Well, I saw you write his name\Nin your notebook.
+Dialogue: 0,0:04:08.49,0:04:10.69,Default,,0,0,0,,Oh, I so wish I could talk to him!
+Dialogue: 0,0:04:10.77,0:04:12.21,Default,,0,0,0,,Well, why couldn't you?
+Dialogue: 0,0:04:12.29,0:04:15.17,Default,,0,0,0,,There's no reason a girl can't\Ntell a boy that she likes him.
+Dialogue: 0,0:04:15.25,0:04:17.61,Default,,0,0,0,,What if he doesn't\Nfeel the same about me?
+Dialogue: 0,0:04:17.69,0:04:20.45,Default,,0,0,0,,Uh, you won't know\Nuntil you ask, Flora.
+Dialogue: 0,0:04:20.53,0:04:24.25,Default,,0,0,0,,Well, yeah, but... maybe you could\Nfind out how he feels about me.
+Dialogue: 0,0:04:24.33,0:04:26.57,Default,,0,0,0,,Flora, how am I\Nsupposed to do that?
+Dialogue: 0,0:04:26.65,0:04:28.73,Default,,0,0,0,,I don't know.\NMaybe Chatta can help.
+Dialogue: 0,0:04:28.81,0:04:31.05,Default,,0,0,0,,I mean, she always knows\Neverybody's secrets.
+Dialogue: 0,0:04:31.13,0:04:33.37,Default,,0,0,0,,I really don't like\Nthese kinds of situations,
+Dialogue: 0,0:04:33.45,0:04:34.85,Default,,0,0,0,,but I'll see what I can do.
+Dialogue: 0,0:04:34.93,0:04:37.05,Default,,0,0,0,,Oh, thank you Layla!
+Dialogue: 0,0:04:37.13,0:04:40.17,Default,,0,0,0,,Let's see...\NHealing Arts... Oh boy!
+Dialogue: 0,0:04:40.25,0:04:43.25,Default,,0,0,0,,It looks like these books\Nhaven't been taken out in ages!
+Dialogue: 0,0:04:43.33,0:04:45.33,Default,,0,0,0,,Nope! No good.
+Dialogue: 0,0:04:45.41,0:04:46.97,Default,,0,0,0,,Hmm...
+Dialogue: 0,0:04:47.05,0:04:48.61,Default,,0,0,0,,Huh?
+Dialogue: 0,0:04:48.69,0:04:50.65,Default,,0,0,0,,Oh! What's this?
+Dialogue: 0,0:04:50.73,0:04:52.93,Default,,0,0,0,,'Healing Spells,\NCharms and Potions'.
+Dialogue: 0,0:04:53.01,0:04:56.25,Default,,0,0,0,,Hmm. I guess this would be\Na good book to start with.
+Dialogue: 0,0:04:57.85,0:05:00.57,Default,,0,0,0,,EVIL CHUCKLE
+Dialogue: 0,0:05:04.57,0:05:07.53,Default,,0,0,0,,And look at her go,\NLadies and Gentlemen!
+Dialogue: 0,0:05:07.61,0:05:11.57,Default,,0,0,0,,She is unstoppable,\Nunbeatable...Wah!
+Dialogue: 0,0:05:12.85,0:05:15.89,Default,,0,0,0,,- Got it! Come on, Lockette!\N- Wait up!
+Dialogue: 0,0:05:15.97,0:05:18.61,Default,,0,0,0,,#When the moon\Nhits your eye like a b...
+Dialogue: 0,0:05:18.69,0:05:21.57,Default,,0,0,0,,Huh? Chatta?\NUh, is there something wrong?
+Dialogue: 0,0:05:21.65,0:05:24.25,Default,,0,0,0,,- Quick! After them!\N- Okay dokey!
+Dialogue: 0,0:05:27.49,0:05:29.29,Default,,0,0,0,,Huh? What are...
+Dialogue: 0,0:05:31.61,0:05:34.89,Default,,0,0,0,,I think the way out of this\Nlabyrinth is right through here.
+Dialogue: 0,0:05:34.97,0:05:37.57,Default,,0,0,0,,- You think or you're sure?\N- I'm sure, I think.
+Dialogue: 0,0:05:37.65,0:05:39.61,Default,,0,0,0,,I'm catching up!
+Dialogue: 0,0:05:40.89,0:05:42.77,Default,,0,0,0,,Huh?
+Dialogue: 0,0:05:42.85,0:05:45.13,Default,,0,0,0,,Oh!
+Dialogue: 0,0:05:45.21,0:05:48.05,Default,,0,0,0,,The goal is at the end\Nof this tunnel.
+Dialogue: 0,0:05:48.13,0:05:50.05,Default,,0,0,0,,Quick! She's gaining on us.
+Dialogue: 0,0:05:53.65,0:05:55.65,Default,,0,0,0,,- Here it is!\N- Great navigation, Lockette!
+Dialogue: 0,0:05:55.73,0:05:57.89,Default,,0,0,0,,- Now, with a thirty degree angle...\N- Just throw it!
+Dialogue: 0,0:05:57.97,0:06:00.41,Default,,0,0,0,,Here goes! Mph.
+Dialogue: 0,0:06:04.05,0:06:06.45,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:06:06.53,0:06:08.05,Default,,0,0,0,,Piff?
+Dialogue: 0,0:06:08.13,0:06:10.29,Default,,0,0,0,,Huh?
+Dialogue: 0,0:06:10.37,0:06:15.37,Default,,0,0,0,,Toota. Pa...patoota! Ooo.
+Dialogue: 0,0:06:15.45,0:06:16.73,Default,,0,0,0,,The rules clearly state that
+Dialogue: 0,0:06:16.81,0:06:18.77,Default,,0,0,0,,you're not supposed\Nto sleep in the goal hole!
+Dialogue: 0,0:06:18.85,0:06:21.13,Default,,0,0,0,,Hey, where is everybody?
+Dialogue: 0,0:06:22.69,0:06:25.89,Default,,0,0,0,,- Digit, what's that?\N- Huh? Run!
+Dialogue: 0,0:06:25.97,0:06:28.01,Default,,0,0,0,,Let's get outta here!
+Dialogue: 0,0:06:32.13,0:06:34.21,Default,,0,0,0,,Ah!
+Dialogue: 0,0:06:34.29,0:06:35.97,Default,,0,0,0,,Ah oof!
+Dialogue: 0,0:06:48.93,0:06:50.85,Default,,0,0,0,,Mm...
+Dialogue: 0,0:06:50.93,0:06:53.01,Default,,0,0,0,,This is a simple one.
+Dialogue: 0,0:06:54.21,0:06:56.61,Default,,0,0,0,,'Contabeish morbi egrotatun'.
+Dialogue: 0,0:06:56.69,0:06:59.25,Default,,0,0,0,,Oops! That's not good.
+Dialogue: 0,0:06:59.33,0:07:01.89,Default,,0,0,0,,Hi Bloom! Have you seen Amore,\Nby any chance?
+Dialogue: 0,0:07:01.97,0:07:03.65,Default,,0,0,0,,No, I haven't.\NAnd come to think of it,
+Dialogue: 0,0:07:03.73,0:07:05.69,Default,,0,0,0,,Layla said she couldn't find\NChatta earlier.
+Dialogue: 0,0:07:05.77,0:07:07.65,Default,,0,0,0,,They were going to\Nplay Bamboozleball,
+Dialogue: 0,0:07:07.73,0:07:09.45,Default,,0,0,0,,but that was hours ago.
+Dialogue: 0,0:07:09.53,0:07:11.25,Default,,0,0,0,,We'd better go look for them.
+Dialogue: 0,0:07:16.17,0:07:19.85,Default,,0,0,0,,I wonder where the pixies are.\NI sure hope they're not in trouble.
+Dialogue: 0,0:07:21.29,0:07:25.61,Default,,0,0,0,,Oh... my head!\NI must get back to pixie village.
+Dialogue: 0,0:07:25.69,0:07:28.69,Default,,0,0,0,,Exactly as planned.
+Dialogue: 0,0:07:28.77,0:07:31.21,Default,,0,0,0,,Pixie village...
+Dialogue: 0,0:07:31.29,0:07:35.97,Default,,0,0,0,,Must get back to Pixie village...
+Dialogue: 0,0:07:36.05,0:07:38.21,Default,,0,0,0,,Pixie village...
+Dialogue: 0,0:07:38.29,0:07:42.41,Default,,0,0,0,,- Must get back to village.\N- Patoo...
+Dialogue: 0,0:07:42.49,0:07:44.49,Default,,0,0,0,,Hey, Lockette! She didn't hear.
+Dialogue: 0,0:07:44.57,0:07:46.09,Default,,0,0,0,,Let's go after her.
+Dialogue: 0,0:07:55.85,0:07:58.13,Default,,0,0,0,,COMPUTER:Access denied...\NAccess denied...
+Dialogue: 0,0:07:58.21,0:08:01.09,Default,,0,0,0,,Ugh! She locked me out.
+Dialogue: 0,0:08:01.17,0:08:03.21,Default,,0,0,0,,I just don't understand Tecna.
+Dialogue: 0,0:08:03.29,0:08:05.61,Default,,0,0,0,,Yah! Timmy, girls are unpredictable.
+Dialogue: 0,0:08:05.69,0:08:09.37,Default,,0,0,0,,One day, they like you.\NAnd the next day, they don't.
+Dialogue: 0,0:08:09.45,0:08:11.57,Default,,0,0,0,,Sometimes,\Nthey'll even pretend not to like you
+Dialogue: 0,0:08:11.65,0:08:13.49,Default,,0,0,0,,so you'll like them even more.
+Dialogue: 0,0:08:13.57,0:08:15.17,Default,,0,0,0,,I think she's disappointed in me.
+Dialogue: 0,0:08:15.25,0:08:17.49,Default,,0,0,0,,Maybe I'm not the kind of hero\Nshe thought I was.
+Dialogue: 0,0:08:17.57,0:08:19.29,Default,,0,0,0,,All Specialists are heroes, Timmy.
+Dialogue: 0,0:08:19.37,0:08:21.57,Default,,0,0,0,,You just haven't had the chance\Nto show her yet.
+Dialogue: 0,0:08:21.65,0:08:24.49,Default,,0,0,0,,So, you think all is not lost\Nand I might still impress Tecna?
+Dialogue: 0,0:08:24.57,0:08:25.93,Default,,0,0,0,,Sure! And while you're at it,
+Dialogue: 0,0:08:26.01,0:08:28.57,Default,,0,0,0,,some nicer clothes would really\Ngive you an edge, you know.
+Dialogue: 0,0:08:28.65,0:08:30.61,Default,,0,0,0,,Uh, no thanks.\NI kinda like how I dress.
+Dialogue: 0,0:08:30.69,0:08:33.05,Default,,0,0,0,,Mm. You should try\Npuffing up your hair a bit.
+Dialogue: 0,0:08:33.13,0:08:35.25,Default,,0,0,0,,Stella gave me this stuff.\NWorks like magic!
+Dialogue: 0,0:08:35.33,0:08:37.57,Default,,0,0,0,,- No, really. It's okay.\N- How about contacts?
+Dialogue: 0,0:08:37.65,0:08:39.45,Default,,0,0,0,,Ah! Never mind.
+Dialogue: 0,0:08:39.53,0:08:41.53,Default,,0,0,0,,There you are!\NWe were worried about you!
+Dialogue: 0,0:08:41.61,0:08:43.89,Default,,0,0,0,,We must... get back...\Nto Pixie village.
+Dialogue: 0,0:08:43.97,0:08:46.73,Default,,0,0,0,,Are you mad? You know that\NLord Darkar will follow you.
+Dialogue: 0,0:08:46.81,0:08:49.89,Default,,0,0,0,,And you know that he must never,\Never find out where the village is!
+Dialogue: 0,0:08:49.97,0:08:52.25,Default,,0,0,0,,Bloom, wait. Why do you\Nwant to go home so much?
+Dialogue: 0,0:08:52.33,0:08:54.73,Default,,0,0,0,,Because... Just because.
+Dialogue: 0,0:08:54.81,0:08:57.69,Default,,0,0,0,,'Because' is not logical, Digit!\NThis isn't like you at all!
+Dialogue: 0,0:08:57.77,0:09:00.85,Default,,0,0,0,,Amore, stop this nonsense\Nimmediately and come over here.
+Dialogue: 0,0:09:00.93,0:09:03.93,Default,,0,0,0,,No. We're homesick. We want to go.
+Dialogue: 0,0:09:04.01,0:09:07.09,Default,,0,0,0,,Pixies! Scatter!
+Dialogue: 0,0:09:07.17,0:09:08.89,Default,,0,0,0,,They're making a run for it!
+Dialogue: 0,0:09:08.97,0:09:10.49,Default,,0,0,0,,We can't let them get away.
+Dialogue: 0,0:09:10.57,0:09:12.89,Default,,0,0,0,,Transform. Magic Winx!
+Dialogue: 0,0:09:12.97,0:09:18.49,Default,,0,0,0,,#WINX THEME
+Dialogue: 0,0:09:41.97,0:09:43.61,Default,,0,0,0,,I'm so sorry about this.
+Dialogue: 0,0:09:43.69,0:09:45.37,Default,,0,0,0,,Earth cage!
+Dialogue: 0,0:09:45.45,0:09:47.13,Default,,0,0,0,,Hah!
+Dialogue: 0,0:09:47.21,0:09:48.97,Default,,0,0,0,,Huh?
+Dialogue: 0,0:09:49.05,0:09:51.97,Default,,0,0,0,,Chatta, there is no way\NI can let you go.
+Dialogue: 0,0:09:52.05,0:09:55.53,Default,,0,0,0,,Amore, come back here! Ah!
+Dialogue: 0,0:09:55.61,0:09:59.33,Default,,0,0,0,,Hah! It's so dark out here,\NI can't see a thing.
+Dialogue: 0,0:09:59.41,0:10:01.49,Default,,0,0,0,,Illuminate!
+Dialogue: 0,0:10:03.69,0:10:05.33,Default,,0,0,0,,Ha! There you are!
+Dialogue: 0,0:10:05.41,0:10:09.01,Default,,0,0,0,,No more running, Okay?\NI don't want to ruin my shoes.
+Dialogue: 0,0:10:17.13,0:10:18.97,Default,,0,0,0,,Lockette!
+Dialogue: 0,0:10:20.01,0:10:23.05,Default,,0,0,0,,Where's my little baby pixie?
+Dialogue: 0,0:10:25.85,0:10:27.25,Default,,0,0,0,,Gotcha!
+Dialogue: 0,0:10:27.33,0:10:29.93,Default,,0,0,0,,Let me go! Let me go!
+Dialogue: 0,0:10:30.01,0:10:33.73,Default,,0,0,0,,Sorry. No can do 'til I know\Nwhat's going on with you, Lockette.
+Dialogue: 0,0:10:35.53,0:10:38.77,Default,,0,0,0,,Musa, can you use your sonar\Nto pinpoint their location?
+Dialogue: 0,0:10:38.85,0:10:42.65,Default,,0,0,0,,No, it won't work. Too many trees.\NThe waves will just bounce back.
+Dialogue: 0,0:10:42.73,0:10:44.01,Default,,0,0,0,,Can't you use the net?
+Dialogue: 0,0:10:44.09,0:10:45.85,Default,,0,0,0,,If Digit goes on-line,\NI can find her.
+Dialogue: 0,0:10:45.93,0:10:47.53,Default,,0,0,0,,Otherwise, I'm as lost as you.
+Dialogue: 0,0:10:47.61,0:10:50.21,Default,,0,0,0,,It's not right for a pixie\Nto be away from home so long.
+Dialogue: 0,0:10:50.29,0:10:53.25,Default,,0,0,0,,- Let's hurry.\N- I'll try to find a faster route.
+Dialogue: 0,0:10:54.93,0:10:56.81,Default,,0,0,0,,Okay, we're over here...
+Dialogue: 0,0:10:59.05,0:11:01.73,Default,,0,0,0,,Ha! I've got her location!
+Dialogue: 0,0:11:03.29,0:11:04.73,Default,,0,0,0,,Gotcha!
+Dialogue: 0,0:11:06.29,0:11:10.01,Default,,0,0,0,,Firewall! Come on,\NI'm not gonna hurt you, Digit.
+Dialogue: 0,0:11:10.09,0:11:12.45,Default,,0,0,0,,Musa, this is extremely\Nrude of you.
+Dialogue: 0,0:11:12.53,0:11:14.37,Default,,0,0,0,,I'm very sorry, I just wanna help.
+Dialogue: 0,0:11:14.45,0:11:16.21,Default,,0,0,0,,Back to Alfea.
+Dialogue: 0,0:11:16.29,0:11:17.69,Default,,0,0,0,,Yes!
+Dialogue: 0,0:11:20.85,0:11:22.69,Default,,0,0,0,,Let us GO!
+Dialogue: 0,0:11:22.77,0:11:24.77,Default,,0,0,0,,Quiet, you pixies.\NNow, is everyone here?
+Dialogue: 0,0:11:24.85,0:11:26.37,Default,,0,0,0,,Yes. Uh, no! Where's Piff?
+Dialogue: 0,0:11:26.45,0:11:29.05,Default,,0,0,0,,Oh no! Do you think Piff got away?
+Dialogue: 0,0:11:29.13,0:11:31.85,Default,,0,0,0,,Don't worry. She's over there.
+Dialogue: 0,0:11:31.93,0:11:35.09,Default,,0,0,0,,She flew about ten feet\Nand had to stop to take a nap.
+Dialogue: 0,0:11:35.17,0:11:38.73,Default,,0,0,0,,THE WINX LAUGH
+Dialogue: 0,0:11:40.89,0:11:45.41,Default,,0,0,0,,Laugh while you still can, fairies.\NSoon, it will be time for tears.
+Dialogue: 0,0:11:56.29,0:11:58.37,Default,,0,0,0,,I've put the pixies in a safe place.
+Dialogue: 0,0:11:58.45,0:12:00.37,Default,,0,0,0,,It will give us the time we need.
+Dialogue: 0,0:12:00.45,0:12:02.13,Default,,0,0,0,,But what's wrong with them?
+Dialogue: 0,0:12:02.21,0:12:04.77,Default,,0,0,0,,They are under the influence\Nof a homesickness spell.
+Dialogue: 0,0:12:04.85,0:12:06.89,Default,,0,0,0,,It compels them\Nto return to their village.
+Dialogue: 0,0:12:06.97,0:12:09.41,Default,,0,0,0,,Frankly, I believe\NLord Darkar is behind this.
+Dialogue: 0,0:12:09.49,0:12:12.05,Default,,0,0,0,,Miss Faragonda, you've been\Nkeeping something from us
+Dialogue: 0,0:12:12.13,0:12:14.21,Default,,0,0,0,,about Darkar and the pixies,\Nam I right?
+Dialogue: 0,0:12:14.29,0:12:15.73,Default,,0,0,0,,And what about Red Fountain?
+Dialogue: 0,0:12:15.81,0:12:18.21,Default,,0,0,0,,Does this have something\Nto do with what the Trix stole?
+Dialogue: 0,0:12:18.29,0:12:21.01,Default,,0,0,0,,The Specialists said they can't\Ntalk about it. What's going on?
+Dialogue: 0,0:12:21.09,0:12:24.37,Default,,0,0,0,,Saladin and I have discovered that\NDarkar is after the four quadrants
+Dialogue: 0,0:12:24.45,0:12:26.93,Default,,0,0,0,,of something called: "the Codex."
+Dialogue: 0,0:12:27.01,0:12:28.57,Default,,0,0,0,,Is it a magical artifact?
+Dialogue: 0,0:12:28.65,0:12:31.65,Default,,0,0,0,,Not quite. But if Darkar\Ngets a hold of all four pieces,
+Dialogue: 0,0:12:31.73,0:12:32.97,Default,,0,0,0,,it will be a real disaster.
+Dialogue: 0,0:12:33.05,0:12:35.33,Default,,0,0,0,,So, the Trix got the first one\Nfrom Red Fountain.
+Dialogue: 0,0:12:35.41,0:12:38.09,Default,,0,0,0,,That means another piece\Nis being kept in Pixie village.
+Dialogue: 0,0:12:38.17,0:12:40.37,Default,,0,0,0,,- What about the other two?\N- Cloud Tower and Alfea.
+Dialogue: 0,0:12:40.45,0:12:43.69,Default,,0,0,0,,That means we must be vigilant,\Nnow that Darkar's plan is in motion.
+Dialogue: 0,0:12:43.77,0:12:45.01,Default,,0,0,0,,First things first!
+Dialogue: 0,0:12:45.09,0:12:47.01,Default,,0,0,0,,- We've gotta help the pixies.\N- But how?
+Dialogue: 0,0:12:47.09,0:12:49.53,Default,,0,0,0,,Bloom, don't you think\Nthis is a great opportunity
+Dialogue: 0,0:12:49.61,0:12:51.29,Default,,0,0,0,,to test your new healing powers?
+Dialogue: 0,0:12:51.37,0:12:53.65,Default,,0,0,0,,Absolutely!\NI'll give it my best shot.
+Dialogue: 0,0:13:07.93,0:13:09.89,Default,,0,0,0,,Mph.
+Dialogue: 0,0:13:09.97,0:13:13.05,Default,,0,0,0,,The things I do to make new friends.
+Dialogue: 0,0:13:13.13,0:13:14.69,Default,,0,0,0,,What's this? A poem?!
+Dialogue: 0,0:13:14.77,0:13:17.29,Default,,0,0,0,,"Your voice:\Nthe murmur of windswept trees..."
+Dialogue: 0,0:13:17.37,0:13:20.21,Default,,0,0,0,,Hmm! 'Your hair,\Ntall grasses on a summer day.'
+Dialogue: 0,0:13:20.29,0:13:23.73,Default,,0,0,0,,Ugh! How lame!\N'The mirror of fauna is...'
+Dialogue: 0,0:13:23.81,0:13:25.29,Default,,0,0,0,,LAYLA GASPS
+Dialogue: 0,0:13:30.09,0:13:31.73,Default,,0,0,0,,Phew! Barely made it!
+Dialogue: 0,0:13:33.85,0:13:36.81,Default,,0,0,0,,Okay. A purification spell.
+Dialogue: 0,0:13:39.93,0:13:42.29,Default,,0,0,0,,Mortifer fatalis silenti.
+Dialogue: 0,0:13:46.41,0:13:47.81,Default,,0,0,0,,Help!
+Dialogue: 0,0:13:51.13,0:13:52.85,Default,,0,0,0,,Huh hah!
+Dialogue: 0,0:13:54.09,0:13:56.01,Default,,0,0,0,,SMASH! PLANT CRIES
+Dialogue: 0,0:13:57.57,0:14:00.69,Default,,0,0,0,,Woah!\NWhat's wrong with this book?
+Dialogue: 0,0:14:03.45,0:14:06.01,Default,,0,0,0,,This is terrible! Piff is homesick.
+Dialogue: 0,0:14:06.09,0:14:08.81,Default,,0,0,0,,We've got to get her\Nback to the village.
+Dialogue: 0,0:14:12.81,0:14:14.21,Default,,0,0,0,,What was that?
+Dialogue: 0,0:14:17.49,0:14:18.89,Default,,0,0,0,,Someone's here.
+Dialogue: 0,0:14:18.97,0:14:20.37,Default,,0,0,0,,Wh-who is it?
+Dialogue: 0,0:14:20.45,0:14:23.37,Default,,0,0,0,,Most importantly,\Nwhat is it gonna do to us?
+Dialogue: 0,0:14:31.69,0:14:35.21,Default,,0,0,0,,Ah, Bloom! Come in.
+Dialogue: 0,0:14:35.29,0:14:38.01,Default,,0,0,0,,Thank you, Ma'am. I've been\Nworking on my healing spells,
+Dialogue: 0,0:14:38.09,0:14:39.89,Default,,0,0,0,,but nothing seems to work.
+Dialogue: 0,0:14:39.97,0:14:42.73,Default,,0,0,0,,I see. And this is the book\Nyou've been using?
+Dialogue: 0,0:14:42.81,0:14:44.21,Default,,0,0,0,,- Yes.\N- Let me see.
+Dialogue: 0,0:14:44.29,0:14:46.41,Default,,0,0,0,,Oh my! Where did you get this book?
+Dialogue: 0,0:14:46.49,0:14:47.93,Default,,0,0,0,,At the library.
+Dialogue: 0,0:14:48.01,0:14:51.01,Default,,0,0,0,,- It's not from our collection.\N- I don't understand.
+Dialogue: 0,0:14:51.09,0:14:53.33,Default,,0,0,0,,Someone planted it there,\Nperhaps as a trap.
+Dialogue: 0,0:14:53.41,0:14:55.41,Default,,0,0,0,,You're lucky\Nnothing serious happened.
+Dialogue: 0,0:14:55.49,0:14:57.21,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:14:57.29,0:14:59.89,Default,,0,0,0,,Here, take this one.
+Dialogue: 0,0:14:59.97,0:15:01.37,Default,,0,0,0,,And go check on the pixies.
+Dialogue: 0,0:15:01.45,0:15:05.09,Default,,0,0,0,,Remember: they cannot be allowed\Nto lead Darkar to the Codex.
+Dialogue: 0,0:15:05.17,0:15:08.29,Default,,0,0,0,,- I'm scared.\N- We must be strong, everyone.
+Dialogue: 0,0:15:11.45,0:15:13.25,Default,,0,0,0,,Oh! Here it comes!
+Dialogue: 0,0:15:14.57,0:15:17.09,Default,,0,0,0,,- Hey! He set us free!\N- We're still in danger.
+Dialogue: 0,0:15:17.17,0:15:19.49,Default,,0,0,0,,Right. First thing we gotta do\Nis get back home.
+Dialogue: 0,0:15:19.57,0:15:21.49,Default,,0,0,0,,We'll feel much safer there.
+Dialogue: 0,0:15:31.41,0:15:33.61,Default,,0,0,0,,Run on home, little pixies!
+Dialogue: 0,0:15:33.69,0:15:35.49,Default,,0,0,0,,EVIL CACKLE
+Dialogue: 0,0:15:35.57,0:15:37.09,Default,,0,0,0,,Minions!
+Dialogue: 0,0:15:37.17,0:15:39.77,Default,,0,0,0,,THE MONSTERS ROAR
+Dialogue: 0,0:15:40.77,0:15:42.85,Default,,0,0,0,,LAYLA GASPS
+Dialogue: 0,0:15:44.89,0:15:48.29,Default,,0,0,0,,Huh? Oof. Musa!
+Dialogue: 0,0:15:48.37,0:15:51.13,Default,,0,0,0,,Ohh. Ow! Layla, are you alright?
+Dialogue: 0,0:15:51.21,0:15:52.97,Default,,0,0,0,,I'm fine. What's the rush?
+Dialogue: 0,0:15:53.05,0:15:55.73,Default,,0,0,0,,- The pixies have escaped.\N- Escaped! How?
+Dialogue: 0,0:15:55.81,0:15:57.93,Default,,0,0,0,,Oh, well, someone set them free.
+Dialogue: 0,0:15:58.01,0:16:00.41,Default,,0,0,0,,Huh. I don't like the sound of that.
+Dialogue: 0,0:16:00.49,0:16:02.77,Default,,0,0,0,,So uh... Layla,\Nwhere have you been?
+Dialogue: 0,0:16:02.85,0:16:06.53,Default,,0,0,0,,I, uh... never mind. Come on!\NWe gotta catch the pixies.
+Dialogue: 0,0:16:06.61,0:16:08.41,Default,,0,0,0,,By the way, where's Bloom?
+Dialogue: 0,0:16:08.49,0:16:11.29,Default,,0,0,0,,Still working on a way to reverse\Nthe homesickness spell.
+Dialogue: 0,0:16:11.37,0:16:13.81,Default,,0,0,0,,No time for chit-chat, girls.\NLet's move.
+Dialogue: 0,0:16:15.29,0:16:18.05,Default,,0,0,0,,Hurry! They'll be following us.
+Dialogue: 0,0:16:18.13,0:16:21.89,Default,,0,0,0,,We're going as fast as we can,\NChatta, but Piff is heavy!
+Dialogue: 0,0:16:21.97,0:16:25.65,Default,,0,0,0,,Listen, Amore and I\Ncan carry her for a while.
+Dialogue: 0,0:16:41.01,0:16:43.97,Default,,0,0,0,,Flora! Are you sure\Nwe're going the right way?
+Dialogue: 0,0:16:44.05,0:16:47.65,Default,,0,0,0,,Yes, the forest plants know\Nexactly which way the pixies went.
+Dialogue: 0,0:16:47.73,0:16:50.37,Default,,0,0,0,,While you're at it, Flora,\Nyou could tell these thorny bushes
+Dialogue: 0,0:16:50.45,0:16:52.89,Default,,0,0,0,,not to rip my clothes...
+Dialogue: 0,0:16:52.97,0:16:54.41,Default,,0,0,0,,Let's see...
+Dialogue: 0,0:16:54.49,0:16:57.81,Default,,0,0,0,,This spell will cure 'magic-induced\Nsadness and longing'.
+Dialogue: 0,0:16:57.89,0:17:01.29,Default,,0,0,0,,That's got to work.\NBut there's no time to try it out.
+Dialogue: 0,0:17:03.25,0:17:05.41,Default,,0,0,0,,Let's take a little break.
+Dialogue: 0,0:17:05.49,0:17:06.89,Default,,0,0,0,,Ohh.
+Dialogue: 0,0:17:10.69,0:17:12.89,Default,,0,0,0,,- Did you guys hear that?\N- What?
+Dialogue: 0,0:17:12.97,0:17:16.57,Default,,0,0,0,,Ah! I knew it! We're gonna be\Ngobbled up by furry monsters!
+Dialogue: 0,0:17:16.65,0:17:19.13,Default,,0,0,0,,- No, you're not.\N- You're coming back with us.
+Dialogue: 0,0:17:21.09,0:17:22.77,Default,,0,0,0,,Leave us alone, okay!
+Dialogue: 0,0:17:22.85,0:17:25.45,Default,,0,0,0,,Come on, pixies. Be reasonable.
+Dialogue: 0,0:17:25.53,0:17:28.01,Default,,0,0,0,,Alright. We've wasted enough time.
+Dialogue: 0,0:17:33.37,0:17:36.01,Default,,0,0,0,,I knew it! We are gonna\Nbe gobbled up after all!
+Dialogue: 0,0:17:36.09,0:17:38.09,Default,,0,0,0,,No way! Magic Winx!
+Dialogue: 0,0:17:38.17,0:17:43.01,Default,,0,0,0,,#WINX THEME
+Dialogue: 0,0:17:58.73,0:18:00.77,Default,,0,0,0,,THE MONSTERS ROAR
+Dialogue: 0,0:18:21.69,0:18:24.25,Default,,0,0,0,,Roots! Bind that monster fast!
+Dialogue: 0,0:18:25.29,0:18:26.69,Default,,0,0,0,,Ahh!
+Dialogue: 0,0:18:29.53,0:18:32.37,Default,,0,0,0,,Now, I'll get you!
+Dialogue: 0,0:18:32.45,0:18:34.45,Default,,0,0,0,,Finally!
+Dialogue: 0,0:18:34.53,0:18:36.29,Default,,0,0,0,,Flora, watch out!
+Dialogue: 0,0:18:38.21,0:18:40.05,Default,,0,0,0,,Here, choke on this!
+Dialogue: 0,0:18:40.13,0:18:41.53,Default,,0,0,0,,Argh!
+Dialogue: 0,0:18:42.57,0:18:44.89,Default,,0,0,0,,Yummy, isn't it?
+Dialogue: 0,0:18:44.97,0:18:47.29,Default,,0,0,0,,Yikes! He's got two mouths!
+Dialogue: 0,0:18:47.37,0:18:49.65,Default,,0,0,0,,Two? More like twenty!
+Dialogue: 0,0:18:52.61,0:18:55.17,Default,,0,0,0,,I hope I'm not too late.
+Dialogue: 0,0:18:55.25,0:18:58.37,Default,,0,0,0,,Come on! Let's go\Nwhile they're busy fighting.
+Dialogue: 0,0:18:58.45,0:19:01.05,Default,,0,0,0,,We shouldn't abandon our fairies\Nat a time like this...
+Dialogue: 0,0:19:01.13,0:19:03.85,Default,,0,0,0,,but we must get back\Nto Pixie village.
+Dialogue: 0,0:19:03.93,0:19:05.57,Default,,0,0,0,,Yes. Pixie village.
+Dialogue: 0,0:19:05.65,0:19:07.61,Default,,0,0,0,,That's more like it...
+Dialogue: 0,0:19:10.45,0:19:13.45,Default,,0,0,0,,Musa, can you bounce\Nthe monster up into a tree?
+Dialogue: 0,0:19:13.53,0:19:15.73,Default,,0,0,0,,Let me try.
+Dialogue: 0,0:19:15.81,0:19:18.13,Default,,0,0,0,,Bounce!
+Dialogue: 0,0:19:18.21,0:19:19.89,Default,,0,0,0,,Bounce!
+Dialogue: 0,0:19:19.97,0:19:21.77,Default,,0,0,0,,Bounce!
+Dialogue: 0,0:19:21.85,0:19:23.85,Default,,0,0,0,,I'll hang him up.
+Dialogue: 0,0:19:23.93,0:19:25.65,Default,,0,0,0,,FLORA STRAINS WITH EFFORT
+Dialogue: 0,0:19:27.97,0:19:30.17,Default,,0,0,0,,Come on, Stella! He's all yours!
+Dialogue: 0,0:19:35.01,0:19:38.09,Default,,0,0,0,,Oh no! Not again!
+Dialogue: 0,0:19:38.17,0:19:40.57,Default,,0,0,0,,Tell me this isn't happening...
+Dialogue: 0,0:19:40.65,0:19:43.65,Default,,0,0,0,,Mph. Wait! The pixies are gone\Nagain.
+Dialogue: 0,0:19:43.73,0:19:46.05,Default,,0,0,0,,Our wings are covered\Nwith that sticky stuff.
+Dialogue: 0,0:19:46.13,0:19:47.65,Default,,0,0,0,,We can't go after them.
+Dialogue: 0,0:19:47.73,0:19:50.33,Default,,0,0,0,,Wh-what's that sound?\NIt's getting closer...
+Dialogue: 0,0:19:51.37,0:19:53.57,Default,,0,0,0,,Show me the way to Pixie village,
+Dialogue: 0,0:19:53.65,0:19:56.29,Default,,0,0,0,,to the Codex, and to your doom...
+Dialogue: 0,0:19:57.49,0:19:59.73,Default,,0,0,0,,Bloom!
+Dialogue: 0,0:19:59.81,0:20:02.73,Default,,0,0,0,,I got here, hahh,\Nas fast, hahh, as I could.
+Dialogue: 0,0:20:02.81,0:20:04.61,Default,,0,0,0,,Did you find a counter-spell?
+Dialogue: 0,0:20:04.69,0:20:06.65,Default,,0,0,0,,Here. Take this and go.
+Dialogue: 0,0:20:09.85,0:20:11.93,Default,,0,0,0,,The trees are talking.
+Dialogue: 0,0:20:12.01,0:20:14.29,Default,,0,0,0,,The pixies are almost home.
+Dialogue: 0,0:20:14.37,0:20:15.97,Default,,0,0,0,,What are you waiting for?
+Dialogue: 0,0:20:18.45,0:20:20.41,Default,,0,0,0,,Alright.
+Dialogue: 0,0:20:20.49,0:20:22.97,Default,,0,0,0,,Show me the secret path...
+Dialogue: 0,0:20:23.05,0:20:25.21,Default,,0,0,0,,Flora, where are they?
+Dialogue: 0,0:20:25.29,0:20:27.29,Default,,0,0,0,,- Straight ahead.\N- Hurry up!
+Dialogue: 0,0:20:27.37,0:20:29.89,Default,,0,0,0,,Quickly, quickly...
+Dialogue: 0,0:20:29.97,0:20:33.49,Default,,0,0,0,,There they are. I see them!\NI sure hope this works.
+Dialogue: 0,0:20:35.05,0:20:37.17,Default,,0,0,0,,Oh, I'd better pronounce this right.
+Dialogue: 0,0:20:37.25,0:20:40.53,Default,,0,0,0,,Medicor desiderium incolumis.
+Dialogue: 0,0:20:43.77,0:20:45.53,Default,,0,0,0,,BLOOM GASPS
+Dialogue: 0,0:20:45.61,0:20:46.93,Default,,0,0,0,,It worked!
+Dialogue: 0,0:20:49.01,0:20:51.25,Default,,0,0,0,,What are we doing?
+Dialogue: 0,0:20:51.33,0:20:54.81,Default,,0,0,0,,We must get back to our bonded\Nfairies and lend them a hand.
+Dialogue: 0,0:20:56.81,0:20:59.25,Default,,0,0,0,,No! I was so close!
+Dialogue: 0,0:21:02.13,0:21:05.05,Default,,0,0,0,,You're sure the poem was about me?
+Dialogue: 0,0:21:05.13,0:21:06.33,Default,,0,0,0,,Well, it wasn't finished
+Dialogue: 0,0:21:06.41,0:21:08.85,Default,,0,0,0,,but what else could go\Nwith 'Fauna' except 'Flora'?
+Dialogue: 0,0:21:08.93,0:21:11.05,Default,,0,0,0,,I really think you\Nshould send him a message.
+Dialogue: 0,0:21:11.13,0:21:13.41,Default,,0,0,0,,- Tell him how you feel.\N- I'm not sure about that.
+Dialogue: 0,0:21:13.49,0:21:16.09,Default,,0,0,0,,But maybe I'll send\Nhim a little something.
+Dialogue: 0,0:21:19.69,0:21:21.05,Default,,0,0,0,,Huh?
+Dialogue: 0,0:21:23.53,0:21:25.37,Default,,0,0,0,,Woah...
+Dialogue: 0,0:21:28.29,0:21:30.61,Default,,0,0,0,,FLORA GIGGLES
+Dialogue: 0,0:21:30.69,0:21:33.89,Default,,0,0,0,,This battle is yours, fairies.
+Dialogue: 0,0:21:33.97,0:21:36.77,Default,,0,0,0,,Next time,\Nyou will not be so fortunate.
+Dialogue: 0,0:21:44.13,0:21:46.89,Default,,0,0,0,,In our next episode of Winx Club:
+Dialogue: 0,0:21:46.97,0:21:50.81,Default,,0,0,0,,Musa meets Jared,\Na Specialist with a crush on her.
+Dialogue: 0,0:21:50.89,0:21:53.09,Default,,0,0,0,,Musa's feelings are divided,
+Dialogue: 0,0:21:53.17,0:21:56.73,Default,,0,0,0,,so Bloom holds a slumber party\Nto cheer her up.
+Dialogue: 0,0:21:56.81,0:22:01.49,Default,,0,0,0,,But then, Darcy uses Jared\Nto set a trap for the fairies.
